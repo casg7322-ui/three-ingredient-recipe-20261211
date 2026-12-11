@@ -34,7 +34,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "One tin of tuna, one egg, sourdough crumbs: chill the mix 15 min, sear hot until a shattering golden crust forms — tender inside, crab-cake luxe for pennies.";
+  "One tin of tuna, one egg, sourdough crumbs: mix, shape, chill 15 min, sear hot till a shattering golden crust forms — flaky inside, crab-cake luxe for pennies.";
 
 // The bounty gate accepts UTF-8 text of 1 to 160 characters in
 // /output/entry.txt, not only white space, and the brief asks

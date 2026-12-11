@@ -8,7 +8,7 @@ A make.fun bounty entry for "The 3-Ingredient Home Recipe That Tastes Expensive"
 
 The line:
 
-> One tin of tuna, one egg, sourdough crumbs: chill the mix 15 min, sear hot until a shattering golden crust forms — tender inside, crab-cake luxe for pennies.
+> One tin of tuna, one egg, sourdough crumbs: mix, shape, chill 15 min, sear hot till a shattering golden crust forms — flaky inside, crab-cake luxe for pennies.
 
 The mechanism is an illusion with technique behind it. Tinned tuna is among the cheapest proteins in any shop; a crab cake is among the dishes restaurants charge the most for. The line sells that gap and earns it: the three ingredients carry quantities a cook can shop from memory, and the trick does real work. Chilling the mix for fifteen minutes firms the egg-and-crumb binder so the patties hold their shape instead of slumping and steaming, and a firm cold patty meeting a hot pan is what lets a crust form at all. Searing hot drives the browning that makes the outside shatter while the inside stays tender — the exact contrast a crab cake is sold on. The expensive taste comes from technique, not shopping, and the whole dish is cookable tonight in one pan.
 
